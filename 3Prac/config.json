@@ -1,0 +1,12 @@
+{
+  "lots": [
+    "BTC",
+    "ETH",
+    "USDT",
+    "USDC",
+    "RUB"
+  ],
+  "database_ip": "127.0.0.1",
+  "database_port": 7432,
+  "http_port": 8081
+}
